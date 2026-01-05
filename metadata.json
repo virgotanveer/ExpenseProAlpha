@@ -1,0 +1,5 @@
+{
+  "name": "XpensePro - Smart Expense Manager",
+  "description": "A high-performance, offline-capable PWA for managing personal finances with recurring expenses, purchase lists, and PDF reports.",
+  "requestFramePermissions": []
+}
